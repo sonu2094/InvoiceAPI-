@@ -1,0 +1,50 @@
+
+
+
+First ISSUE in Data base SQL QUERY 
+
+1.   CREATE TAABLE Invoices (
+    InvoiceID INT PRIMARY KEY,
+    CustomerName VARCHAR(100)
+); when i Execute the query we are find ise -- Unknown object type 'TAABLE' used in a CREATE, DROP, or ALTER statement.
+
+
+-- For the fixt I check the Table name
+correct Query -
+CREATE Table Invoices (
+    InvoiceID INT PRIMARY KEY,
+    CustomerName VARCHAR(100)
+);
+
+
+
+2.
+CREATE TABLE InvoiceItems (
+    ItemID INT PRIMARY KEY,
+    InvoiceID INT,
+    Name VARCHAR(100),
+    Price DECIML(10,2),
+    FOREIGN KEY (InvoiceID) REFRENCES Invoices(InvoiceID)
+);
+
+here is also syntext error DECIML, REFRENCES both word speling is in correct.
+
+Correct Query -
+
+CREATE TABLE InvoiceItems (
+    ItemID INT PRIMARY KEY,
+    InvoiceID INT,
+    Name VARCHAR(100),
+    Price Decimal(10,2),
+    FOREIGN KEY (InvoiceID) References Invoices(InvoiceID)
+);
+
+
+-- API Fixd Code
+
+- Create an API Application using EF and DB First Approach
+- Add Two model in model folder InvoieItem and Invoice 
+- Download Package for the EF, Sql and Swagger
+- Configure Swagger in program.cs and launchSettings file 
+- All Couse polycy to Access URL for UI APpliation
+ 
